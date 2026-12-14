@@ -103,6 +103,9 @@ export const metadata: Metadata = {
     },
   },
   category: "technology",
+  verification: {
+    google: "OXgs0anpKeROa01q5CX6XqLrwGHCW3wkAeBsmeurzok",
+  },
   classification: "Portfolio & Engineering Consulting",
 };
 
