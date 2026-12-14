@@ -158,15 +158,15 @@ export default function Services() {
     <section id="services" className="py-12 md:py-20">
       <div className="mx-auto max-w-6xl px-6">
         {/* Adaptive card container */}
-        <div className="rounded-[32px] border border-slate-200/80 dark:border-slate-800 bg-white/95 dark:bg-slate-900/90 p-8 md:p-14 text-slate-900 dark:text-white shadow-xl dark:shadow-2xl relative overflow-hidden transition-colors duration-300">
+        <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/95 dark:bg-slate-900/90 p-8 md:p-14 text-slate-900 dark:text-white shadow-xl dark:shadow-2xl relative overflow-hidden transition-colors duration-300">
           {/* Subtle background glow accents */}
           <div className="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-blue-500/10 dark:bg-blue-600/15 blur-3xl" />
           <div className="pointer-events-none absolute -left-20 -bottom-20 h-80 w-80 rounded-full bg-indigo-500/10 dark:bg-indigo-600/10 blur-3xl" />
 
           {/* Section Header */}
           <div className="relative z-10">
-            <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 dark:border-blue-900/60 bg-blue-50/80 dark:bg-blue-950/40 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-blue-700 dark:text-blue-300">
-              <span className="h-1.5 w-1.5 rounded-full bg-blue-600 dark:bg-blue-400 animate-live-pulse" />
+            <div className="flex items-center gap-3 text-sm font-semibold text-brand-600 dark:text-brand-400">
+              <span className="h-px w-8 bg-current" />
               Full-Lifecycle Engineering Services
             </div>
 
@@ -184,7 +184,7 @@ export default function Services() {
             {serviceBlocks.map((block) => (
               <div
                 key={block.num}
-                className="group relative flex flex-col justify-between rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-slate-50/70 dark:bg-slate-950/60 p-7 backdrop-blur-sm transition-all duration-300 hover:border-blue-500/40 hover:bg-white dark:hover:bg-slate-900 hover:-translate-y-1.5 hover:shadow-xl"
+                className="group relative flex flex-col justify-between rounded-2xl border border-slate-200/80 dark:border-slate-800/80 bg-slate-50/70 dark:bg-slate-950/60 p-7 transition-all duration-300 hover:border-blue-500/40 hover:bg-white dark:hover:bg-slate-900 hover:-translate-y-1.5 hover:shadow-xl"
               >
                 <div>
                   {/* Top Bar: Number & Badge */}
@@ -244,7 +244,7 @@ export default function Services() {
             </div>
             <a
               href="#book"
-              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 px-6 py-3 text-xs font-bold text-white shadow-lg shadow-blue-500/20 transition hover:scale-105 flex-shrink-0"
+              className="inline-flex items-center gap-2 rounded-full bg-slate-900 hover:bg-brand-600 dark:bg-white dark:text-slate-900 dark:hover:bg-brand-400 px-6 py-3 text-xs font-bold text-white shadow-lg transition hover:scale-105 flex-shrink-0"
             >
               <span>Schedule Architecture Call</span>
               <ArrowRight className="h-3.5 w-3.5" />

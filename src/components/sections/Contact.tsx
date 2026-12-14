@@ -91,7 +91,7 @@ export default function Contact() {
       {/* ============ BOOK A CALL SECTION ============ */}
       <section id="book" className="py-16 md:py-24">
         <div className="mx-auto max-w-6xl px-6">
-          <div className="rounded-[32px] border border-blue-200 dark:border-blue-900/60 bg-gradient-to-br from-blue-50/60 via-white to-indigo-50/40 dark:from-slate-900 dark:via-[#090d16] dark:to-blue-950/40 p-8 md:p-14 text-slate-900 dark:text-white shadow-xl dark:shadow-2xl backdrop-blur-2xl relative overflow-hidden">
+          <div className="rounded-2xl border border-blue-200 dark:border-blue-900/60 bg-gradient-to-br from-blue-50/60 via-white to-indigo-50/40 dark:from-slate-900 dark:via-[#0c0c0d] dark:to-blue-950/40 p-8 md:p-14 text-slate-900 dark:text-white shadow-xl dark:shadow-2xl relative overflow-hidden">
             <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-500/10 dark:bg-indigo-500/10 blur-3xl" />
 
             <div className="relative z-10 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
@@ -136,10 +136,10 @@ export default function Contact() {
       {/* ============ CONTACT INQUIRY SECTION ============ */}
       <section id="contact" className="py-16 md:py-24">
         <div className="mx-auto max-w-6xl px-6">
-          <div className="rounded-[32px] border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-8 md:p-14 text-slate-900 dark:text-white grid gap-10 lg:grid-cols-2 items-start shadow-xl dark:shadow-2xl backdrop-blur-2xl">
+          <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-8 md:p-14 text-slate-900 dark:text-white grid gap-10 lg:grid-cols-2 items-start shadow-xl dark:shadow-2xl">
             {/* Left Column: Scope Intake Form */}
             <div>
-              <div className="text-xs font-bold uppercase tracking-widest text-blue-600 dark:text-blue-400 font-syne">
+              <div className="text-sm font-semibold text-brand-600 dark:text-brand-400">
                 Project Scope Inquiry
               </div>
               <h2 className="mt-3 font-syne text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white md:text-4xl leading-tight">
@@ -249,7 +249,7 @@ export default function Contact() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 py-3 text-xs font-bold text-white shadow-md transition hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer"
+                    className="w-full flex items-center justify-center gap-2 rounded-xl bg-slate-900 hover:bg-brand-600 dark:bg-white dark:text-slate-900 dark:hover:bg-brand-400 hover:from-blue-500 hover:to-indigo-500 py-3 text-xs font-bold text-white shadow-md transition hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer"
                   >
                     {isSubmitting ? (
                       <span className="flex items-center justify-center gap-2">

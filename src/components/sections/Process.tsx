@@ -51,7 +51,7 @@ export default function Process() {
         {steps.map((s) => (
           <div
             key={s.step}
-            className="flex flex-col justify-between rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-7 shadow-sm dark:shadow-xl backdrop-blur-xl transition-all duration-300 hover:border-blue-500/40 hover:-translate-y-1.5 hover:shadow-lg dark:hover:shadow-blue-950/20"
+            className="flex flex-col justify-between rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-7 shadow-sm dark:shadow-xl transition-all duration-300 hover:border-blue-500/40 hover:-translate-y-1.5 hover:shadow-lg dark:hover:shadow-blue-950/20"
           >
             <div>
               <div className="flex items-center justify-between">

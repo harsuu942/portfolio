@@ -1,16 +1,35 @@
 import type { Metadata, Viewport } from "next";
+import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
+const display = Space_Grotesk({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+const body = Inter({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600"],
+  variable: "--font-body",
+  display: "swap",
+});
+
 export const viewport: Viewport = {
-  themeColor: "#f8fafc",
+  themeColor: "#fafafa",
   width: "device-width",
   initialScale: 1,
 };
 
 export const metadata: Metadata = {
-  title: "Harsh Shah – Lead Mobile, AI, Web & eCommerce Architect",
+  title: {
+    default: "Harsh Shah – AI, Flutter & SaaS Architect | Founder of CrewlyOps",
+    template: "%s | Harsh Shah",
+  },
   description:
-    "Lead Mobile, AI & Full-Stack Solutions Architect with 8+ years experience. Specializing in cross-platform Flutter/Android apps, Agentic AI (MCP, Bedrock), modern SaaS web platforms, and custom Shopify eCommerce storefronts.",
+    "Hire Harsh Shah, a remote AI, Flutter and SaaS architect for clients in the US, UK, Europe and India. 8+ years: agentic AI (MCP, RAG), mobile apps, Shopify Plus.",
+  applicationName: "Harsh Shah Portfolio",
   metadataBase: new URL("https://harsuu.vercel.app"),
   alternates: {
     canonical: "https://harsuu.vercel.app",
@@ -26,31 +45,25 @@ export const metadata: Metadata = {
   },
   keywords: [
     "Harsh Shah",
-    "Flutter Developer",
-    "Android Developer",
-    "AI Engineer",
-    "Agentic AI",
-    "Model Context Protocol",
-    "MCP",
-    "AWS Bedrock",
-    "ColBERT RAG",
-    "Milvus Vector DB",
-    "Next.js Developer",
-    "React Web Developer",
-    "Shopify Developer",
-    "Shopify Plus Expert",
-    "Headless Commerce",
-    "SaaS Platform Architect",
-    "Mobile Solutions Architect",
-    "Technical Product Consultant",
-    "Full-Stack Engineer",
-    "MLOps SageMaker",
-    "Apache Airflow",
-    "Hire Flutter Developer",
-    "Freelance AI Engineer",
-    "Hire Mobile App Developer",
-    "Shopify Plus Consultant",
-    "Full-Stack AI Architect",
+    "Harsh Shah developer",
+    "hire freelance AI engineer",
+    "remote AI developer",
+    "freelance AI engineer India",
+    "agentic AI developer",
+    "Model Context Protocol developer",
+    "RAG developer",
+    "hire Flutter developer",
+    "remote Flutter developer",
+    "hire Flutter developer India",
+    "Flutter app development",
+    "Android app developer",
+    "SaaS development consultant",
+    "Next.js developer",
+    "Shopify Plus developer",
+    "freelance solutions architect",
+    "solutions architect India",
+    "CrewlyOps",
+    "CrewlyOps founder",
   ],
   authors: [{ name: "Harsh Shah", url: "https://harsuu.vercel.app" }],
   creator: "Harsh Shah",
@@ -61,31 +74,21 @@ export const metadata: Metadata = {
     telephone: false,
   },
   openGraph: {
-    title: "Harsh Shah – Lead Mobile, AI, Web & eCommerce Architect",
+    title: "Harsh Shah – AI, Flutter & SaaS Architect | Founder of CrewlyOps",
     description:
-      "8+ years architecting Flutter/Android mobile apps, Agentic AI (MCP, Bedrock), SaaS web platforms, and custom Shopify eCommerce storefronts.",
+      "8+ years building agentic AI, Flutter mobile apps, SaaS platforms and Shopify stores. Founder of CrewlyOps. Book a free 30-min architecture call.",
     url: "https://harsuu.vercel.app",
     siteName: "Harsh Shah – Lead Solutions Architect",
     locale: "en_US",
+    alternateLocale: ["en_GB", "en_IN"],
     type: "website",
-    images: [
-      {
-        url: "https://harsuu.vercel.app/harsh_profile.jpg",
-        secureUrl: "https://harsuu.vercel.app/harsh_profile.jpg",
-        width: 442,
-        height: 580,
-        alt: "Harsh Shah – Lead Mobile, AI, Web & eCommerce Solutions Architect",
-        type: "image/jpeg",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Harsh Shah – Lead Mobile, AI, Web & eCommerce Architect",
+    title: "Harsh Shah – AI, Flutter & SaaS Architect | Founder of CrewlyOps",
     description:
-      "Cross-platform mobile apps, Agentic AI (MCP, Bedrock), SaaS web platforms, and Shopify eCommerce solutions.",
+      "8+ years building agentic AI, Flutter mobile apps, SaaS platforms and Shopify stores. Founder of CrewlyOps. Book a free 30-min architecture call.",
     creator: "@harsuu942",
-    images: ["https://harsuu.vercel.app/harsh_profile.jpg"],
   },
   robots: {
     index: true,
@@ -101,9 +104,6 @@ export const metadata: Metadata = {
   },
   category: "technology",
   classification: "Portfolio & Engineering Consulting",
-  verification: {
-    google: ["google5f77342e8d1f8765.html", "google5f77342e8d1f8765"],
-  },
 };
 
 const jsonLd = {
@@ -123,7 +123,8 @@ const jsonLd = {
       "@type": "Person",
       "@id": "https://harsuu.vercel.app/#person",
       name: "Harsh Shah",
-      jobTitle: "Lead Mobile, AI, Web & eCommerce Solutions Architect",
+      jobTitle: "Lead Mobile, AI, Web & eCommerce Solutions Architect; Founder of CrewlyOps",
+      worksFor: { "@id": "https://crewlyops-team.netlify.app/#organization" },
       image: "https://harsuu.vercel.app/harsh_profile.jpg",
       url: "https://harsuu.vercel.app",
       sameAs: [
@@ -140,9 +141,19 @@ const jsonLd = {
         "Milvus Vector Database",
         "Next.js & Modern SaaS Web Platforms",
         "Shopify Plus & Headless eCommerce",
-        "AWS SageMaker & Apache Airflow MLOps"
+        "AWS SageMaker & Apache Airflow MLOps",
+        "HRMS & Indian Statutory Payroll SaaS"
       ],
       description: "Solutions architect delivering high-scale mobile applications, Agentic AI systems, modern SaaS web platforms, and custom Shopify storefronts."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://crewlyops-team.netlify.app/#organization",
+      name: "CrewlyOps",
+      url: "https://crewlyops-team.netlify.app",
+      description: "Unified HRMS, Indian statutory payroll (PF, ESI, PT, TDS) and agile sprints platform for web and mobile.",
+      founder: { "@id": "https://harsuu.vercel.app/#person" },
+      subjectOf: { "@type": "WebPage", url: "https://harsuu.vercel.app/crewlyops" }
     },
     {
       "@type": "ProfessionalService",
@@ -256,14 +267,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
-          rel="stylesheet"
-        />
         {/* Anti-flash theme initialization */}
         <script
           dangerouslySetInnerHTML={{
@@ -275,7 +280,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-screen bg-slate-50 text-slate-900 dark:bg-[#090d16] dark:text-slate-100 transition-colors duration-300 antialiased">
+      <body className="min-h-screen bg-slate-50 text-slate-900 dark:bg-[#0c0c0d] dark:text-slate-100 transition-colors duration-300 antialiased">
         {children}
       </body>
     </html>

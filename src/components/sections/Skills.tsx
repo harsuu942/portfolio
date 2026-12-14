@@ -76,7 +76,7 @@ export default function Skills() {
         {skillCards.map((c) => (
           <div
             key={c.title}
-            className={`rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-7 shadow-sm dark:shadow-xl backdrop-blur-xl transition-all duration-300 hover:border-blue-500/40 hover:-translate-y-1.5 hover:shadow-lg dark:hover:shadow-blue-950/20 border-t-[3px] ${c.borderClass}`}
+            className={`rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-7 shadow-sm dark:shadow-xl transition-all duration-300 hover:border-blue-500/40 hover:-translate-y-1.5 hover:shadow-lg dark:hover:shadow-blue-950/20 border-t-[3px] ${c.borderClass}`}
           >
             <div className="text-3xl mb-3">{c.icon}</div>
             <h3 className="font-syne text-base font-bold text-slate-900 dark:text-white mb-4">

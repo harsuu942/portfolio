@@ -12,7 +12,7 @@ export default function About() {
       <div className="grid gap-8 lg:grid-cols-12 items-start">
         {/* Left Column: Narrative */}
         <div className="lg:col-span-7">
-          <div className="relative overflow-hidden rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-8 md:p-10 shadow-xl backdrop-blur-xl">
+          <div className="relative overflow-hidden rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-8 md:p-10 shadow-xl">
             {/* Top decorative gradient bar */}
             <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-blue-600 via-indigo-600 to-sky-600" />
 
@@ -36,7 +36,7 @@ export default function About() {
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href="#book"
-                className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 px-6 py-3 text-xs font-bold text-white shadow-lg shadow-blue-500/20 transition hover:-translate-y-0.5"
+                className="inline-flex items-center gap-2 rounded-full bg-slate-900 hover:bg-brand-600 dark:bg-white dark:text-slate-900 dark:hover:bg-brand-400 px-6 py-3 text-xs font-bold text-white shadow-lg transition hover:-translate-y-0.5"
               >
                 Book Technical Feasibility Call →
               </a>
@@ -87,7 +87,7 @@ export default function About() {
 
         {/* Right Column: Pillars & Enterprise Guarantees */}
         <div className="lg:col-span-5 space-y-6">
-          <div className="rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-7 shadow-xl backdrop-blur-xl">
+          <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-7 shadow-xl">
             <div className="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400 font-syne">
               Core Deliverables
             </div>
@@ -127,7 +127,7 @@ export default function About() {
           </div>
 
           {/* Enterprise Guarantees Card */}
-          <div className="rounded-3xl border border-blue-200/80 dark:border-slate-800 bg-gradient-to-b from-blue-50/60 to-white dark:from-slate-900/90 dark:to-slate-950 p-6 shadow-xl backdrop-blur-xl">
+          <div className="rounded-2xl border border-blue-200/80 dark:border-slate-800 bg-gradient-to-b from-blue-50/60 to-white dark:from-slate-900/90 dark:to-slate-950 p-6 shadow-xl">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-white font-syne">
               <ShieldCheck className="h-4 w-4 text-blue-600 dark:text-blue-400" />
               <span>Enterprise Standards &amp; Client Protection</span>

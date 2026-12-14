@@ -1,8 +1,11 @@
+import Link from "next/link";
+import { crewlyopsLink } from "@/lib/crewlyops";
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-slate-200/80 dark:border-slate-800 bg-slate-100/80 dark:bg-[#090d16] py-14 px-6 text-xs text-slate-600 dark:text-slate-400 transition-colors">
+    <footer className="border-t border-slate-200/80 dark:border-slate-800 bg-slate-100/80 dark:bg-[#0c0c0d] py-14 px-6 text-xs text-slate-600 dark:text-slate-400 transition-colors">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left">
@@ -12,9 +15,20 @@ export default function Footer() {
             <p className="mt-1 text-slate-500 dark:text-slate-400 font-light max-w-md">
               Lead Solutions Architect • Mobile (Flutter/Android), Agentic AI (MCP, Bedrock), SaaS Web Platforms, and Shopify Plus eCommerce.
             </p>
+            <p className="mt-1 text-slate-500 dark:text-slate-400 font-light">
+              Founder of{" "}
+              <Link className="font-medium text-indigo-600 dark:text-indigo-400 hover:underline" href="/crewlyops">
+                CrewlyOps
+              </Link>
+              , HRMS &amp; Indian payroll SaaS.
+            </p>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
+            <a className="hover:text-indigo-600 dark:hover:text-indigo-400 transition font-medium" href={crewlyopsLink("/", "footer")} target="_blank" rel="noopener">
+              CrewlyOps
+            </a>
+            <span>•</span>
             <a className="hover:text-blue-600 dark:hover:text-blue-400 transition" href="https://github.com/harsuu942" target="_blank" rel="noreferrer">
               GitHub
             </a>

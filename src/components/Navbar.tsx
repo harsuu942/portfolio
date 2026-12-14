@@ -6,11 +6,11 @@ import { ArrowRight, Phone } from "./ui/icons";
 import ThemeToggle from "./ThemeToggle";
 
 const links = [
+  { id: "crewlyops", label: "CrewlyOps" },
   { id: "services", label: "Services" },
-  { id: "projects", label: "Case Studies" },
-  { id: "skills", label: "Tech Stack" },
+  { id: "projects", label: "Work" },
+  { id: "process", label: "Process" },
   { id: "about", label: "About" },
-  { id: "process", label: "Delivery" },
   { id: "contact", label: "Contact" },
 ];
 
@@ -30,15 +30,15 @@ export default function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         scrolled
-          ? "border-b border-slate-200/80 bg-white/85 dark:border-slate-800 dark:bg-[#090d16]/90 backdrop-blur-2xl shadow-sm dark:shadow-xl dark:shadow-black/40 py-3.5 px-6 md:px-12"
+          ? "border-b border-slate-200/80 bg-white/85 dark:border-slate-800 dark:bg-[#0c0c0d]/90 shadow-sm dark:shadow-xl dark:shadow-black/40 py-3.5 px-6 md:px-12"
           : "border-b border-transparent bg-transparent py-4 px-6 md:px-12"
       )}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between">
         {/* Brand Logo */}
         <a href="#top" className="group flex items-center gap-3">
-          <span className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 p-[1px] shadow-md shadow-blue-500/20">
-            <span className="flex h-full w-full items-center justify-center rounded-[11px] bg-white dark:bg-[#090d16] text-sm font-bold font-syne text-blue-600 dark:text-blue-400 transition group-hover:bg-transparent group-hover:text-white">
+          <span className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 p-[1px] shadow-md">
+            <span className="flex h-full w-full items-center justify-center rounded-[11px] bg-white dark:bg-[#0c0c0d] text-sm font-bold font-syne text-blue-600 dark:text-blue-400 transition group-hover:bg-transparent group-hover:text-white">
               HS
             </span>
           </span>
@@ -61,7 +61,7 @@ export default function Navbar() {
             <a
               key={l.id}
               href={`#${l.id}`}
-              className="text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+              className="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
             >
               {l.label}
             </a>
@@ -84,7 +84,7 @@ export default function Navbar() {
 
           <a
             href="#book"
-            className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 px-5 py-2 text-xs font-bold text-white shadow-md shadow-blue-500/20 transition hover:shadow-lg hover:-translate-y-0.5"
+            className="group inline-flex items-center gap-2 rounded-full bg-slate-900 hover:bg-brand-600 dark:bg-white dark:text-slate-900 dark:hover:bg-brand-400 px-5 py-2 text-xs font-bold text-white shadow-md transition hover:shadow-lg hover:-translate-y-0.5"
           >
             <span>Book 30-Min Call</span>
             <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
@@ -112,7 +112,7 @@ export default function Navbar() {
 
       {/* Mobile Dropdown */}
       {mobileMenuOpen && (
-        <div className="mt-3 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#090d16]/95 p-5 shadow-2xl backdrop-blur-2xl md:hidden">
+        <div className="mt-3 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#0c0c0d]/95 p-5 shadow-2xl md:hidden">
           <nav className="flex flex-col space-y-3.5">
             {links.map((l) => (
               <a
@@ -128,7 +128,7 @@ export default function Navbar() {
               <a
                 href="#book"
                 onClick={() => setMobileMenuOpen(false)}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-4 py-2.5 text-xs font-bold text-white shadow-md"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 hover:bg-brand-600 dark:bg-white dark:text-slate-900 dark:hover:bg-brand-400 px-4 py-2.5 text-xs font-bold text-white shadow-md"
               >
                 Book 30-Min Call
               </a>
