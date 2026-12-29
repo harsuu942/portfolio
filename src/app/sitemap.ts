@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { servicePages, servicePath } from "@/lib/services";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://harsuu.vercel.app";
@@ -17,5 +18,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    ...servicePages.map((s) => ({
+      url: `${baseUrl}${servicePath(s.slug)}`,
+      lastModified: currentDate,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
   ];
 }

@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { servicePath } from "@/lib/services";
 import { ArrowRight, Bot, Cpu, Database, Globe, ShoppingBag, Smartphone, TrendingUp, Workflow, Zap } from "@/components/ui/icons";
 
 interface ServiceBlock {
@@ -9,11 +11,14 @@ interface ServiceBlock {
   desc: string;
   tagsLabel: string;
   tags: string[];
+  /** Links the card to its own page. */
+  page?: { slug: string; label: string };
 }
 
 const serviceBlocks: ServiceBlock[] = [
   {
     num: "01",
+    page: { slug: "ai-agent-development", label: "More about AI agent development" },
     badge: "Enterprise AI",
     badgeColor: "bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border-blue-200 dark:border-blue-800/60",
     icon: "🤖",
@@ -31,6 +36,7 @@ const serviceBlocks: ServiceBlock[] = [
   },
   {
     num: "02",
+    page: { slug: "flutter-app-development", label: "More about Flutter app development" },
     badge: "High-Scale Mobile",
     badgeColor: "bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800/60",
     icon: "📱",
@@ -49,6 +55,7 @@ const serviceBlocks: ServiceBlock[] = [
   },
   {
     num: "03",
+    page: { slug: "saas-development", label: "More about SaaS development" },
     badge: "Modern Web & SaaS",
     badgeColor: "bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border-sky-200 dark:border-sky-800/60",
     icon: "🌐",
@@ -67,6 +74,7 @@ const serviceBlocks: ServiceBlock[] = [
   },
   {
     num: "04",
+    page: { slug: "shopify-development", label: "More about Shopify development" },
     badge: "High-Converting D2C",
     badgeColor: "bg-violet-50 dark:bg-violet-950/60 text-violet-700 dark:text-violet-300 border-violet-200 dark:border-violet-800/60",
     icon: "🛍️",
@@ -209,6 +217,15 @@ export default function Services() {
                   <p className="mt-2.5 text-xs text-slate-600 dark:text-slate-300 font-light leading-relaxed">
                     {block.desc}
                   </p>
+
+                  {block.page && (
+                    <Link
+                      href={servicePath(block.page.slug)}
+                      className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 dark:text-brand-400 hover:underline"
+                    >
+                      {block.page.label} <ArrowRight className="h-3.5 w-3.5" />
+                    </Link>
+                  )}
                 </div>
 
                 {/* Tech Tags */}

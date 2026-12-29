@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { crewlyopsLink } from "@/lib/crewlyops";
+import { servicePages, servicePath } from "@/lib/services";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -50,6 +51,14 @@ export default function Footer() {
             </a>
           </div>
         </div>
+
+        <nav aria-label="Services" className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 md:justify-start">
+          {servicePages.map((s) => (
+            <Link key={s.slug} className="hover:text-brand-600 dark:hover:text-brand-400 transition font-medium" href={servicePath(s.slug)}>
+              {s.name}
+            </Link>
+          ))}
+        </nav>
 
         <div className="mt-8 border-t border-slate-200 dark:border-slate-800 pt-6 text-center text-slate-500">
           © {currentYear} Harsh Shah. All rights reserved. Built for production scale and high-converting client delivery.

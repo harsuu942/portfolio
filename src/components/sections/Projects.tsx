@@ -16,7 +16,7 @@ interface ProjectItem {
   link?: { href: string; label: string; external?: boolean };
 }
 
-const allProjects: ProjectItem[] = [
+export const allProjects: ProjectItem[] = [
   // Own product
   {
     id: "crewlyops",
