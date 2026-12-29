@@ -12,23 +12,23 @@ export function crewlyopsLink(path = "/", content = "portfolio") {
 
 export const crewlyopsModules = [
   {
+    icon: "✅",
+    title: "Client Work & Compliance",
+    desc: "Track GST, TDS, audit and other client jobs from assignment to sign-off. Monthly and quarterly work repeats by itself.",
+  },
+  {
     icon: "🕒",
     title: "Attendance & Leave",
-    desc: "Attendance punches, leave requests and approval rules for every team, in one place.",
+    desc: "Web check-in with breaks, and leave requests shown next to the work they would delay.",
   },
   {
     icon: "🧾",
-    title: "Indian Statutory Payroll",
-    desc: "Payroll with PF, ESI, Professional Tax and TDS handled, plus payslips for every employee.",
+    title: "Indian Payroll",
+    desc: "Payroll with PF, ESI, Professional Tax and TDS, plus payslips for every employee.",
   },
   {
-    icon: "🏃",
-    title: "Agile Sprints & Kanban",
-    desc: "Sprint boards, Kanban, time tracking and client billing reports for delivery teams.",
-  },
-  {
-    icon: "🔒",
-    title: "One Secure Workspace",
-    desc: "A tenant-isolated workspace for HR, finance, engineering and operations, on web and mobile.",
+    icon: "📊",
+    title: "Time, Sprints & Reports",
+    desc: "Client timers, sprint boards and daily reports by person, client or month, with Excel export.",
   },
 ];

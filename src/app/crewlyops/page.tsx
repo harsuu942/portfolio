@@ -5,14 +5,16 @@ import { ArrowRight, Sparkles } from "@/components/ui/icons";
 import { CREWLYOPS_URL, crewlyopsLink, crewlyopsModules } from "@/lib/crewlyops";
 
 const PAGE_URL = "https://harsuu.vercel.app/crewlyops";
-const TITLE = "CrewlyOps – HRMS & Indian Payroll Software (PF, ESI, TDS)";
+const TITLE = "CrewlyOps – Client Work, HR & Payroll Software for India";
 const DESCRIPTION =
-  "CrewlyOps, built by Harsh Shah, is HRMS software for Indian companies: attendance, leave, payroll with PF, ESI, PT and TDS, and agile sprints. 14-day free trial.";
+  "CrewlyOps, built by Harsh Shah, helps Indian CA firms and service teams track client work, GST and TDS jobs, attendance, leave and payroll. 14-day free trial.";
 
 export const metadata: Metadata = {
   title: TITLE,
   keywords: [
     "CrewlyOps",
+    "practice management software for CA firms",
+    "GST and TDS work tracking software",
     "HRMS software India",
     "payroll software India",
     "PF ESI payroll software",
@@ -47,10 +49,10 @@ const jsonLd = {
       name: "CrewlyOps",
       url: CREWLYOPS_URL,
       applicationCategory: "BusinessApplication",
-      applicationSubCategory: "HRMS & Payroll",
+      applicationSubCategory: "Practice Management, HRMS & Payroll",
       operatingSystem: "Web, Android, iOS",
       description:
-        "Unified HRMS with attendance, leave, Indian statutory payroll (PF, ESI, PT, TDS) and agile sprint management in a tenant-isolated workspace.",
+        "Client work, GST, TDS and audit job tracking with sign-off, attendance, leave, time tracking and Indian payroll in one workspace.",
       offers: [
         {
           "@type": "Offer",
@@ -83,15 +85,15 @@ const jsonLd = {
 const story = [
   {
     title: "The problem",
-    body: "Growing Indian companies often run attendance in one app, payroll in a spreadsheet and project delivery in another tool. Statutory deductions like PF, ESI, Professional Tax and TDS are easy to get wrong, and nobody has one view of people, pay and delivery.",
+    body: "Service businesses often track client work in spreadsheets, attendance in another app and payroll somewhere else. Deadlines for GST, TDS and audit work slip, it is unclear who signed off what, and nobody has one view of people, clients and pay.",
   },
   {
     title: "What CrewlyOps does",
-    body: "CrewlyOps puts HR, payroll and delivery into one workspace. Employees punch attendance and apply for leave, HR runs payroll with Indian statutory rules and issues payslips, and engineering teams plan sprints, track time and produce client billing reports.",
+    body: "Every client job sits on one board until it is signed off, and monthly or quarterly work is created automatically. The same workspace handles attendance, leave, client time and payroll, with daily reports by person, client or month. CrewlyOps tracks GST and TDS work; your team still files the returns on the government portals.",
   },
   {
     title: "Who it is for",
-    body: "Small and mid-sized Indian companies, especially service and technology teams, where HR, finance, engineering and operations all need the same source of truth. Each company gets its own isolated workspace on web and mobile.",
+    body: "CA and accounting firms, agencies, and other small and mid-sized Indian service companies that do recurring work for many clients. Employees see their own tasks, attendance and leave, while partners and managers see the whole firm.",
   },
 ];
 
@@ -114,11 +116,11 @@ export default function CrewlyOpsPage() {
           Product · Founder Story
         </div>
         <h1 className="mt-4 font-syne text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white md:text-5xl leading-[1.1]">
-          CrewlyOps: the HRMS, Indian Payroll &amp; Agile Sprints Platform I Built
+          CrewlyOps: the Client Work, HR &amp; Payroll Platform I Built
         </h1>
         <p className="mt-5 text-base leading-relaxed text-slate-600 dark:text-slate-300 md:text-lg font-light">
           I&rsquo;m Harsh Shah, a solutions architect with 8+ years building mobile, AI and SaaS products for clients.
-          CrewlyOps is my own product: one workspace for attendance, leave, statutory payroll and sprint delivery.
+          CrewlyOps is my own product: one workspace for client work, compliance deadlines, attendance, leave and payroll.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center gap-3">

@@ -20,7 +20,7 @@ export default function Footer() {
               <Link className="font-medium text-indigo-600 dark:text-indigo-400 hover:underline" href="/crewlyops">
                 CrewlyOps
               </Link>
-              , HRMS &amp; Indian payroll SaaS.
+              , client work, HR &amp; payroll SaaS.
             </p>
           </div>
 

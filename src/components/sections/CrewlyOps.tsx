@@ -16,13 +16,13 @@ export default function CrewlyOps() {
             </div>
 
             <h2 className="mt-3 font-syne text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white md:text-5xl">
-              CrewlyOps: HRMS, Indian Payroll &amp; Agile Sprints in One Workspace
+              CrewlyOps: Client Work, HR &amp; Payroll in One Workspace
             </h2>
 
             <p className="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300 md:text-base font-light">
               I founded and built <b className="font-semibold text-slate-900 dark:text-white">CrewlyOps</b>, a SaaS platform for
-              growing Indian companies. It brings attendance, leave, statutory payroll (PF, ESI, PT, TDS) and sprint delivery
-              together, so HR, finance and engineering teams stop juggling separate tools.
+              Indian service businesses, from CA and accounting firms to agencies and tech teams. It shows who is doing what for
+              each client, what is signed off, who is on leave and what payroll is due, without juggling separate tools.
             </p>
 
             <div className="mt-5 flex flex-wrap gap-2 text-xs font-semibold">

@@ -1,10 +1,7 @@
-"use client";
-
 import Link from "next/link";
-import { useState } from "react";
 import Section from "@/components/ui/Section";
 import { crewlyopsLink } from "@/lib/crewlyops";
-import { ArrowRight, Bot, Cpu, Database, Globe, ShoppingBag, Smartphone, TrendingUp } from "@/components/ui/icons";
+import { ArrowRight } from "@/components/ui/icons";
 
 interface ProjectItem {
   id: string;
@@ -27,10 +24,10 @@ const allProjects: ProjectItem[] = [
     categoryLabel: "SaaS · Founder",
     badgeBg: "bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800/60",
     icon: "🚀",
-    title: "CrewlyOps – HRMS, Indian Payroll & Agile Sprints",
-    desc: "My own SaaS product: one tenant-isolated workspace for attendance and leave, Indian statutory payroll (PF, ESI, PT, TDS) with payslips, and agile sprints with time tracking and client billing reports, on web and mobile.",
+    title: "CrewlyOps – Client Work, HR & Payroll",
+    desc: "My own SaaS product for Indian service businesses: client work and GST, TDS and audit jobs tracked to sign-off, plus attendance, leave, time tracking and payroll in one workspace.",
     metrics: "Live · 14-day free trial",
-    tags: ["SaaS", "HRMS", "Payroll", "Multi-Tenant", "Web & Mobile"],
+    tags: ["SaaS", "Practice Management", "HRMS", "Payroll", "Multi-Tenant"],
     link: { href: "/crewlyops", label: "Read the case study" },
   },
   // AI Projects (Blue)
@@ -90,6 +87,7 @@ const allProjects: ProjectItem[] = [
     desc: "Production fitness social platform connecting certified instructors and students. Features live workout streaming via Agora SDK, short video reels feed, in-app payments, and real-time chat via WebSockets.",
     metrics: "15k+ Users on App Store & Play Store",
     tags: ["Flutter", "Agora SDK", "WebSockets", "Stripe Payments"],
+    link: { href: "https://apps.apple.com/gb/app/gymfans/id1632168343", label: "View on the App Store", external: true },
   },
   {
     id: "explore-pay",
@@ -196,52 +194,21 @@ const allProjects: ProjectItem[] = [
   },
 ];
 
-type CategoryFilter = "all" | "ai" | "mobile" | "web" | "ecommerce";
+const featuredIds = ["crewlyops", "gymfans", "agentic-bi", "regulatory-rag", "cursinn", "shopify-plus-store"];
+const featured = featuredIds.flatMap((id) => allProjects.filter((p) => p.id === id));
+const others = allProjects.filter((p) => !featuredIds.includes(p.id));
 
 export default function Projects() {
-  const [filter, setFilter] = useState<CategoryFilter>("all");
-
-  const filteredProjects =
-    filter === "all"
-      ? allProjects
-      : allProjects.filter((p) => p.category === filter);
-
   return (
     <Section
       id="projects"
-      eyebrow="Selected Work &amp; Case Studies"
-      title="Featured Platforms &amp; Client Deliverables"
-      description="Explore production systems spanning Agentic AI &amp; RAG pipelines, scalable mobile apps, modern SaaS web platforms, and custom eCommerce storefronts."
+      eyebrow="Selected Work"
+      title="Six Projects That Show What I Do"
+      description="My own SaaS product, plus AI, mobile and Shopify work for clients."
     >
-      {/* Category Filter Bar */}
-      <div className="flex flex-wrap items-center gap-2 mb-10">
-        {[
-          { id: "all", label: "All Projects" },
-          { id: "ai", label: "🤖 Agentic AI & RAG" },
-          { id: "mobile", label: "📱 Mobile Apps" },
-          { id: "web", label: "🌐 Web & SaaS" },
-          { id: "ecommerce", label: "🛍️ eCommerce & Shopify" },
-        ].map((tab) => {
-          const isActive = filter === tab.id;
-          return (
-            <button
-              key={tab.id}
-              onClick={() => setFilter(tab.id as CategoryFilter)}
-              className={`rounded-full px-5 py-2 text-xs font-bold transition-all duration-200 ${
-                isActive
-                  ? "bg-slate-900 hover:bg-brand-600 dark:bg-white dark:text-slate-900 dark:hover:bg-brand-400 text-white shadow-md scale-105"
-                  : "bg-white dark:bg-slate-900/80 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-blue-500/40 hover:text-blue-600 dark:hover:text-blue-400 shadow-sm"
-              }`}
-            >
-              {tab.label}
-            </button>
-          );
-        })}
-      </div>
-
       {/* Animated Card Grid */}
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {filteredProjects.map((p) => (
+        {featured.map((p) => (
           <div
             key={p.id}
             className="group flex flex-col justify-between rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900/80 p-7 shadow-sm dark:shadow-xl transition-all duration-300 hover:border-blue-500/40 hover:-translate-y-2 hover:shadow-xl dark:hover:shadow-blue-950/20"
@@ -312,6 +279,22 @@ export default function Projects() {
           </div>
         ))}
       </div>
+
+      {/* Everything else, collapsed */}
+      <details className="group/more mt-10 border-y border-slate-200 dark:border-slate-800">
+        <summary className="flex cursor-pointer list-none items-center justify-between py-5 text-sm font-semibold text-slate-900 dark:text-white [&::-webkit-details-marker]:hidden">
+          {others.length} more projects
+          <span aria-hidden className="text-xl leading-none transition-transform group-open/more:rotate-45">+</span>
+        </summary>
+        <ul className="grid gap-x-10 pb-6 md:grid-cols-2">
+          {others.map((p) => (
+            <li key={p.id} className="border-t border-slate-200 dark:border-slate-800 py-4">
+              <h3 className="text-sm font-semibold text-slate-900 dark:text-white">{p.title}</h3>
+              <p className="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{p.desc}</p>
+            </li>
+          ))}
+        </ul>
+      </details>
 
       {/* High-Converting Bottom Banner */}
       <div className="mt-14 rounded-2xl border border-blue-200/80 dark:border-slate-800 bg-gradient-to-r from-blue-50/80 via-white to-indigo-50/60 dark:from-slate-900/90 dark:to-slate-950 p-8 text-center shadow-lg dark:shadow-2xl md:p-10">

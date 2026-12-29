@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const display = Space_Grotesk({
@@ -145,7 +146,7 @@ const jsonLd = {
         "Next.js & Modern SaaS Web Platforms",
         "Shopify Plus & Headless eCommerce",
         "AWS SageMaker & Apache Airflow MLOps",
-        "HRMS & Indian Statutory Payroll SaaS"
+        "Practice Management, HRMS & Indian Payroll SaaS"
       ],
       description: "Solutions architect delivering high-scale mobile applications, Agentic AI systems, modern SaaS web platforms, and custom Shopify storefronts."
     },
@@ -154,7 +155,7 @@ const jsonLd = {
       "@id": "https://crewlyops-team.netlify.app/#organization",
       name: "CrewlyOps",
       url: "https://crewlyops-team.netlify.app",
-      description: "Unified HRMS, Indian statutory payroll (PF, ESI, PT, TDS) and agile sprints platform for web and mobile.",
+      description: "Client work, GST and TDS tracking, attendance, leave and Indian payroll in one workspace for service businesses.",
       founder: { "@id": "https://harsuu.vercel.app/#person" },
       subjectOf: { "@type": "WebPage", url: "https://harsuu.vercel.app/crewlyops" }
     },
@@ -285,6 +286,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-slate-50 text-slate-900 dark:bg-[#0c0c0d] dark:text-slate-100 transition-colors duration-300 antialiased">
         {children}
+        <Analytics />
       </body>
     </html>
   );
